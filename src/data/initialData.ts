@@ -26,7 +26,7 @@ export const INITIAL_CHILDREN: Record<ChildId, ChildProfile> = {
     label: 'Adam - 11 Tahun',
     avatar: IMAGES.avatarAdam,
     balance: 145,
-    dailyGoal: 60,
+    dailyGoal: 150,
   },
   sara: {
     id: 'sara',
@@ -35,7 +35,7 @@ export const INITIAL_CHILDREN: Record<ChildId, ChildProfile> = {
     label: 'Sara - 8 Tahun',
     avatar: IMAGES.avatarSara,
     balance: 95,
-    dailyGoal: 45,
+    dailyGoal: 150,
   },
 };
 
@@ -69,9 +69,9 @@ export const INITIAL_TASKS: TaskItem[] = [
   },
   {
     id: 'solat-zuhur',
-    title: 'Solat Zuhur On Time',
+    title: 'Solat on time',
     instruction: 'Ambil gambar sejadah selepas selesai solat',
-    points: 20,
+    points: 100,
     penaltyPoints: 10,
     icon: 'mosque',
     sampleProofImage: IMAGES.proofCleanSink,

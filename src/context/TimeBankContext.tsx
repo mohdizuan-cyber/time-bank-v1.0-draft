@@ -60,11 +60,13 @@ function loadState(): PersistedState {
           ...defaults.children.adam,
           ...parsed.children.adam,
           avatar: defaults.children.adam.avatar,
+          dailyGoal: defaults.children.adam.dailyGoal,
         },
         sara: {
           ...defaults.children.sara,
           ...parsed.children.sara,
           avatar: defaults.children.sara.avatar,
+          dailyGoal: defaults.children.sara.dailyGoal,
         },
       },
     };

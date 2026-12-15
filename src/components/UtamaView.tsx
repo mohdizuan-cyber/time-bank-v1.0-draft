@@ -142,7 +142,7 @@ export const UtamaView: React.FC = () => {
             <div className="bg-surface-container-lowest/90 rounded-xl p-4 space-y-2.5">
               <div className="flex items-center justify-between text-xs font-semibold">
                 <span className="text-on-surface-variant">
-                  Sasaran Harian ({todayEarned}/{activeChild.dailyGoal} Mata)
+                  Sasaran masa ({todayEarned}/{activeChild.dailyGoal}mata)
                 </span>
                 <span className="text-primary tabular-nums">{progressPct}%</span>
               </div>
