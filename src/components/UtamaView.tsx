@@ -88,7 +88,7 @@ export const UtamaView: React.FC = () => {
                 key={child.id}
                 type="button"
                 onClick={() => setActiveChildId(child.id)}
-                className={`min-h-[40px] px-3.5 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-2 transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                className={`min-h-[44px] px-3.5 py-1.5 rounded-lg text-xs font-bold flex items-center gap-2.5 transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                   selected
                     ? 'bg-surface-container-lowest text-on-surface shadow-sm'
                     : 'text-on-surface-variant hover:text-on-surface'
@@ -98,7 +98,7 @@ export const UtamaView: React.FC = () => {
                   src={child.avatar}
                   alt={child.name}
                   referrerPolicy="no-referrer"
-                  className="w-5 h-5 rounded-full object-cover"
+                  className="w-8 h-8 rounded-full object-cover border border-outline-variant/60 shrink-0"
                 />
                 <span>{child.name}</span>
               </button>
@@ -112,17 +112,27 @@ export const UtamaView: React.FC = () => {
         {/* Left Column: Balance & Daily Goal */}
         <section className="lg:col-span-5 space-y-4">
           <div className="bg-primary-container rounded-2xl p-6 text-on-primary-fixed space-y-5">
-            <div className="flex items-start justify-between gap-4">
-              <div className="space-y-1">
-                <p className="text-xs font-semibold uppercase tracking-wider text-on-primary-container">
-                  Baki TimeBank {activeChild.name}
-                </p>
-                <p className="text-4xl font-extrabold tracking-tight tabular-nums">
-                  {activeChild.balance} Mata
-                </p>
+            <div className="flex items-center justify-between gap-4">
+              <div className="flex items-center gap-4 min-w-0">
+                <div className="w-14 h-14 rounded-full overflow-hidden border-[2.5px] border-white shadow-sm shrink-0 bg-surface-container-lowest">
+                  <img
+                    src={activeChild.avatar}
+                    alt={activeChild.name}
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="space-y-0.5 min-w-0">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-on-primary-container truncate">
+                    Baki PointPay {activeChild.name}
+                  </p>
+                  <p className="text-3xl sm:text-4xl font-extrabold tracking-tight tabular-nums">
+                    {activeChild.balance} Mata
+                  </p>
+                </div>
               </div>
-              <div className="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center shrink-0">
-                <span className="material-symbols-outlined material-symbols-filled text-primary text-[28px]">
+              <div className="w-11 h-11 rounded-full bg-surface-container-lowest flex items-center justify-center shrink-0">
+                <span className="material-symbols-outlined material-symbols-filled text-primary text-[24px]">
                   account_balance_wallet
                 </span>
               </div>

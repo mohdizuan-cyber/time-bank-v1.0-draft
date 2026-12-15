@@ -10,8 +10,8 @@ import {
 } from '../types';
 
 export const IMAGES = {
-  avatarAdam: '/src/assets/images/avatar_adam_1797310246743.jpg',
-  avatarSara: '/src/assets/images/avatar_sara_1797310246814.jpg',
+  avatarAdam: '/src/assets/images/avatar_adam_v2_1797319800499.jpg',
+  avatarSara: '/src/assets/images/avatar_sara_v2_1797319801792.jpg',
   rewardScreenTime: '/src/assets/images/reward_screen_time_1797310245272.jpg',
   rewardPocketMoney: '/src/assets/images/reward_pocket_money_1797310245966.jpg',
   rewardMysteryGift: '/src/assets/images/reward_mystery_gift_1797310246221.jpg',

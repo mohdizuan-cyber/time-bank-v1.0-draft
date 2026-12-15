@@ -42,12 +42,12 @@ export const AdminView: React.FC = () => {
             onClick={() => setDropdownOpen((o) => !o)}
             className="w-full min-h-[48px] flex items-center justify-between gap-2 bg-surface-container-lowest border border-outline-variant rounded-xl px-4 py-2.5 text-on-surface hover:bg-surface-container-low transition-colors cursor-pointer"
           >
-            <div className="flex items-center gap-2.5 min-w-0">
+            <div className="flex items-center gap-3 min-w-0">
               <img
                 src={activeChild.avatar}
                 alt={activeChild.name}
                 referrerPolicy="no-referrer"
-                className="w-6 h-6 rounded-full object-cover shrink-0"
+                className="w-9 h-9 rounded-full object-cover border border-primary-container shrink-0"
               />
               <span className="text-sm font-bold truncate">
                 {activeChild.label}
@@ -70,13 +70,21 @@ export const AdminView: React.FC = () => {
                       setActiveChildId(child.id);
                       setDropdownOpen(false);
                     }}
-                    className={`w-full min-h-[44px] text-left px-4 py-3 text-xs font-bold flex items-center justify-between transition-colors cursor-pointer ${
+                    className={`w-full min-h-[48px] text-left px-4 py-2.5 text-xs font-bold flex items-center justify-between transition-colors cursor-pointer ${
                       selected
                         ? 'text-primary bg-primary-container/15'
                         : 'text-on-surface hover:bg-surface-container-low'
                     }`}
                   >
-                    <span>{child.label}</span>
+                    <div className="flex items-center gap-2.5">
+                      <img
+                        src={child.avatar}
+                        alt={child.name}
+                        referrerPolicy="no-referrer"
+                        className="w-8 h-8 rounded-full object-cover border border-outline-variant/60 shrink-0"
+                      />
+                      <span>{child.label}</span>
+                    </div>
                     {selected && (
                       <span className="material-symbols-outlined material-symbols-filled text-primary text-[18px]">
                         check_circle
@@ -235,12 +243,12 @@ export const AdminView: React.FC = () => {
         <aside className="lg:col-span-5 space-y-4">
           <div className="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 space-y-4">
             <div className="flex items-center justify-between gap-3">
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-3.5">
                 <img
                   src={activeChild.avatar}
                   alt={activeChild.name}
                   referrerPolicy="no-referrer"
-                  className="w-12 h-12 rounded-full object-cover border-2 border-primary-container"
+                  className="w-16 h-16 rounded-full object-cover border-[2.5px] border-primary-container shadow-sm shrink-0"
                 />
                 <div>
                   <h2 className="text-base font-bold text-on-surface">

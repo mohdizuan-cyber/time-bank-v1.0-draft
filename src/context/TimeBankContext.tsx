@@ -51,9 +51,22 @@ function loadState(): PersistedState {
     if (!raw) return getDefaultState();
     const parsed = JSON.parse(raw) as Partial<PersistedState>;
     if (!parsed.children || !parsed.transactions) return getDefaultState();
+    const defaults = getDefaultState();
     return {
-      ...getDefaultState(),
+      ...defaults,
       ...parsed,
+      children: {
+        adam: {
+          ...defaults.children.adam,
+          ...parsed.children.adam,
+          avatar: defaults.children.adam.avatar,
+        },
+        sara: {
+          ...defaults.children.sara,
+          ...parsed.children.sara,
+          avatar: defaults.children.sara.avatar,
+        },
+      },
     };
   } catch {
     return getDefaultState();
@@ -417,7 +430,12 @@ export const TimeBankProvider: React.FC<{ children: React.ReactNode }> = ({ chil
         title: `Tebus: ${reward.title}`,
         category: 'tebus',
         amount: -reward.pointsCost,
-        icon: reward.id === 'reward-screen-time' ? 'tv' : reward.id === 'reward-pocket-money' ? 'payments' : 'redeem',
+        icon:
+          reward.id === 'reward-screen-time'
+            ? 'tv'
+            : reward.id === 'reward-pocket-money'
+            ? 'payments'
+            : 'redeem',
         dayGroup: 'Hari ini',
         timestampLabel: `Hari ini, ${timeLabel}`,
       };

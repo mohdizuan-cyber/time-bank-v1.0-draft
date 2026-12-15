@@ -145,7 +145,7 @@ export const HantarBuktiView: React.FC = () => {
                   {task.instruction}
                 </p>
                 <p className="text-sm text-on-surface-variant">
-                  Ketuk di sini untuk ambil gambar bukti
+                  Tekan di sini untuk ambil gambar bukti
                 </p>
               </div>
               <button

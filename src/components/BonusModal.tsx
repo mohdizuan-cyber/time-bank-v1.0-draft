@@ -98,8 +98,8 @@ export const BonusModal: React.FC<BonusModalProps> = ({
           </h2>
 
           {/* Recipient Indicator */}
-          <div className="mt-2.5 inline-flex items-center gap-2 bg-surface-container border border-outline-variant/60 rounded-full pl-1.5 pr-3.5 py-1">
-            <div className="w-6 h-6 rounded-full bg-primary-fixed overflow-hidden border border-primary-container shrink-0">
+          <div className="mt-2.5 inline-flex items-center gap-2.5 bg-surface-container border border-outline-variant/60 rounded-full pl-1.5 pr-4 py-1">
+            <div className="w-9 h-9 rounded-full bg-primary-fixed overflow-hidden border border-primary-container shrink-0">
               <img
                 src={targetChild.avatar}
                 alt={targetChild.name}

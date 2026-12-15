@@ -1,12 +1,12 @@
-# TimeBank — Aplikasi Tugasan & Ganjaran Keluarga
+# PointPay — Aplikasi Tugasan & Ganjaran Keluarga
 
-**TimeBank** ialah aplikasi web mesra keluarga yang membantu ibu bapa dan anak-anak mengurus tugasan harian, mengumpul mata masa (*points*), dan menebus ganjaran dengan cara yang menyeronokkan.
+**PointPay** ialah aplikasi web mesra keluarga yang membantu ibu bapa dan anak-anak mengurus tugasan harian, mengumpul mata masa (*points*), dan menebus ganjaran dengan cara yang menyeronokkan.
 
 ## Cuba Aplikasi Secara Langsung
 
 Anda boleh terus mencuba aplikasi ini melalui pautan di bawah:
 
-**[Buka Aplikasi TimeBank](https://ais-pre-ji3ohqilbrkviu3wpyqzg6-997319690506.asia-northeast1.run.app)**
+**[Buka Aplikasi PointPay](https://ais-pre-ji3ohqilbrkviu3wpyqzg6-997319690506.asia-northeast1.run.app)**
 
 ---
 
@@ -24,7 +24,7 @@ Anda boleh terus mencuba aplikasi ini melalui pautan di bawah:
    - Anak boleh menukar mata yang dikumpul dengan ganjaran seperti **Masa Skrin 30 Minit**, **Wang Saku RM5**, atau **Monthly Mystery Gift (ZUS / Tealive)**.
    - Baki mata ditolak secara automatik dan disemak mengikut had bulanan.
 
-4. **Rekod (Penyata TimeBank)**
+4. **Rekod (Penyata PointPay)**
    - Penyata lengkap semua mata masuk dan keluar yang boleh ditapis mengikut kategori (**Semua**, **Masuk**, **Bonus**, **Penalti**, dan **Tebus**).
 
 5. **Admin (Semakan Mak Ayah & Beri Bonus)**
