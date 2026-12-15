@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ms"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TimeBank - Tebus Ganjaran</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-primary-container": "#245100",
+          "surface-bright": "#fdf9f1",
+          "background": "#fdf9f1",
+          "primary": "#326b00",
+          "surface-container": "#f1ede6",
+          "on-secondary-container": "#720038",
+          "surface-tint": "#326b00",
+          "primary-container": "#7ac943",
+          "on-secondary-fixed-variant": "#8a1148",
+          "error": "#ba1a1a",
+          "on-primary-fixed": "#0a2000",
+          "inverse-on-surface": "#f4f0e8",
+          "on-surface-variant": "#414939",
+          "on-error": "#ffffff",
+          "on-tertiary": "#ffffff",
+          "on-surface": "#1c1c17",
+          "secondary-fixed": "#ffd9e1",
+          "surface-container-lowest": "#ffffff",
+          "tertiary-fixed-dim": "#c0c1ff",
+          "secondary": "#a92e5f",
+          "surface-container-high": "#ece8e0",
+          "on-tertiary-fixed-variant": "#373a9b",
+          "on-secondary-fixed": "#3f001c",
+          "outline-variant": "#c0cab4",
+          "primary-fixed": "#a5f86c",
+          "on-error-container": "#93000a",
+          "error-container": "#ffdad6",
+          "secondary-container": "#fe70a1",
+          "tertiary-container": "#abaeff",
+          "surface-container-highest": "#e6e2da",
+          "primary-fixed-dim": "#8adb53",
+          "on-secondary": "#ffffff",
+          "on-tertiary-fixed": "#04006d",
+          "surface-variant": "#e6e2da",
+          "outline": "#717a67",
+          "secondary-fixed-dim": "#ffb1c6",
+          "on-tertiary-container": "#373a9b",
+          "tertiary-fixed": "#e1e0ff",
+          "surface-dim": "#dddad2",
+          "surface": "#fdf9f1",
+          "on-primary": "#ffffff",
+          "inverse-primary": "#8adb53",
+          "inverse-surface": "#31302b",
+          "on-primary-fixed-variant": "#245100",
+          "tertiary": "#4f54b4",
+          "surface-container-low": "#f7f3eb",
+          "on-background": "#1c1c17"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-md": "1rem",
+          "gutter": "1rem",
+          "margin": "1.25rem",
+          "space-xs": "0.25rem",
+          "space-xl": "2rem",
+          "space-lg": "1.5rem",
+          "space-sm": "0.5rem"
+        },
+        "fontFamily": {
+          "headline-md": ["Plus Jakarta Sans"],
+          "label-lg": ["Plus Jakarta Sans"],
+          "headline-sm": ["Plus Jakarta Sans"],
+          "label-md": ["Plus Jakarta Sans"],
+          "body-md": ["Plus Jakarta Sans"],
+          "headline-lg": ["Plus Jakarta Sans"],
+          "headline-lg-mobile": ["Plus Jakarta Sans"],
+          "label-sm": ["Plus Jakarta Sans"],
+          "title-lg": ["Plus Jakarta Sans"],
+          "body-lg": ["Plus Jakarta Sans"],
+          "title-md": ["Plus Jakarta Sans"]
+        },
+        "fontSize": {
+          "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+          "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+          "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+          "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+          "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+          "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+          "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+          "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+          "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+          "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+          "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }]
+        }
+      }
+    }
+  }
+</script>
+<style>
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    min-height: max(884px, 100dvh);
+  }
+</style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-surface sticky top-0 z-40 border-b border-surface-container-highest">
+<div class="flex justify-between items-center w-full px-5 py-3 max-w-2xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full overflow-hidden border-2 border-primary-container bg-secondary-fixed flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A cute, cheerful flat-vector avatar illustration of a friendly kid smiling with bright eyes, set against a soft pastel yellow circular background. The art style is playful, clean, and gamified like Duolingo, using vibrant emerald green, sky blue, and warm cream tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtzVgTIiqvIKzIWdcIMrIFPaJj8ewaAxYHN7doU549c98xQcanlKSkadRU-N3ij1Fnpl9-QGDBiha0--DpKQLgnijWL_jhFbVRMdAb2nvKlPJs_NGeSDAsMLuXhAZN-upZKTEggs17bu8494gydBf-KQ_J0Y8mor64FPu2jsWrEfLa92TuAdOvLZg1xPj0kABWCqvoWHRNHOWN-mnCRQJUJ0FRclJz34tl3K8qdus"/>
+</div>
+<span class="font-headline-md text-headline-md text-primary font-bold tracking-tight">TimeBank</span>
+</div>
+<button aria-label="Notifikasi" class="w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[22px]">notifications</span>
+</button>
+</div>
+</header>
+<main class="px-5 pt-4 max-w-2xl mx-auto space-y-5">
+<!-- Top Balance Bar -->
+<section class="bg-primary-container rounded-xl p-5 text-on-primary-fixed relative overflow-hidden">
+<div class="flex items-center justify-between relative z-10">
+<div class="space-y-1">
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container font-semibold">KATALOG GANJARAN</p>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-primary-fixed">Baki Anda: <span id="balance-display">145</span> Mata</h1>
+</div>
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-[28px]" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+</div>
+</div>
+</section>
+<!-- Section Header -->
+<div class="flex items-center justify-between pt-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Pilih Ganjaran Anda</h2>
+<span class="font-label-sm text-label-sm bg-secondary-fixed text-on-secondary-fixed-variant px-3 py-1 rounded-full font-semibold">3 Tersedia</span>
+</div>
+<!-- Reward Catalog Cards -->
+<section class="space-y-3">
+<!-- Card 1: Masa Skrin 30 Minit -->
+<article class="bg-surface-container-lowest rounded-lg p-4 border border-surface-container-highest border-l-4 border-l-primary-container flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 rounded-lg bg-surface-container-low flex-shrink-0 overflow-hidden p-1">
+<img class="w-full h-full object-cover rounded" data-alt="A cute, playful flat-vector illustration of a tablet and game controller floating with cheerful sparkles against a soft sky-blue background. Clean rounded shapes, bright cyan and emerald accents, matching a joyful Duolingo-inspired kids e-wallet UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQITz0BhR172PBz9Jv5ffnzXjFTMc3YqQj33mPQ1lPVZ8mEU75JyNJFW5xg4oobNJNRck75cZvx5z7m16dI6qPYsPTCTq-WrAM1JJGEmq_HoEc0fkZpAU8-Id71GQrSUAzMfJgNuILYBdeXQ2wi7FExDsvx4nfbDsnKgRN0UyZziET2IbiOOIj4lscor4Sj8kts0yVciZQPnI5GEeqPDJZ7DP8f0tgUg6b5N7KSPw"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-on-surface">Masa Skrin 30 Minit</h3>
+<div class="inline-flex items-center gap-1.5 bg-surface-container text-on-surface-variant px-2.5 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[15px] text-primary" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-label-md text-label-md">30 Mata</span>
+</div>
+</div>
+</div>
+<button class="w-full sm:w-auto bg-primary-container text-on-primary-fixed font-label-lg text-label-lg px-5 py-2.5 rounded-lg hover:brightness-95 transition-all cursor-pointer" onclick="redeemReward('Masa Skrin 30 Minit', 30)">
+          Tebus Sekarang
+        </button>
+</article>
+<!-- Card 2: Wang Saku RM5 -->
+<article class="bg-surface-container-lowest rounded-lg p-4 border border-surface-container-highest border-l-4 border-l-secondary-container flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 rounded-lg bg-surface-container-low flex-shrink-0 overflow-hidden p-1">
+<img class="w-full h-full object-cover rounded" data-alt="A cute, cheerful flat-vector illustration of a smiling piggy bank with shiny gold coins and a green banknote on a soft sky-blue background. Tactile gamified minimalism style with clean rounded geometry and bright, kid-friendly colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2rpwae3ciortMNICz5glK-5w2YhfwNGD14Owae245XeZTSbNNnQCZ1yS-YOccRxUNHP4I5kmMmPrGLCje_HAcX3hqXalCAm9DYRGVOZIoKOCzi1JlY4Qgze0iUz82IaXe262AOLxYNDnt1vIDE0WrP3uF8qXSwp_OPw0R5E61QWa7DfB4k6qPAtYOOdhJ6U1BwCU6NZBYoK1FKCkvMpAzV0T2ElCKT1vzNK0L3RM"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-on-surface">Wang Saku RM5</h3>
+<div class="inline-flex items-center gap-1.5 bg-surface-container text-on-surface-variant px-2.5 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[15px] text-secondary" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-label-md text-label-md">100 Mata</span>
+</div>
+</div>
+</div>
+<button class="w-full sm:w-auto bg-primary-container text-on-primary-fixed font-label-lg text-label-lg px-5 py-2.5 rounded-lg hover:brightness-95 transition-all cursor-pointer" onclick="redeemReward('Wang Saku RM5', 100)">
+          Tebus Sekarang
+        </button>
+</article>
+<!-- Card 3: Monthly Mystery Gift (ZUS / Tealive) -->
+<article class="bg-surface-container-lowest rounded-lg p-4 border border-surface-container-highest border-l-4 border-l-tertiary flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 rounded-lg bg-surface-container-low flex-shrink-0 overflow-hidden p-1">
+<img class="w-full h-full object-cover rounded" data-alt="A cute, playful flat-vector illustration of a colorful mystery gift box tied with a ribbon next to a cheerful boba tea cup with a straw, set on a soft sky-blue background. Bright, clean, gamified Duolingo-style vector art." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQUnQHhL9I9N0sTyh5G9EfGZTyUB_qyU6be9QywYethGJBJcx4ze7JDG1G3E2EPHnhm_wToobs30SLhDg-8h-BrdXHetfPVO3RG6xE9w4L5alSZ5U-gbkKEkRUKDqDLdgsU885HRhQephxvEOU9BsyAJJgNDKt9a_8NS-kmrKCtqknCWI8ikfO12AQNPhoCwc7ZL76gB0LkrkHn3xPox9RDSdFOw_OWVt_9B92Kjw"/>
+</div>
+<div class="space-y-1">
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed-variant px-2 py-0.5 rounded-full">Had Bulan Ini: 1/1</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">Monthly Mystery Gift (ZUS / Tealive)</h3>
+<div class="inline-flex items-center gap-1.5 bg-surface-container text-on-surface-variant px-2.5 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[15px] text-tertiary" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-label-md text-label-md">200 Mata</span>
+</div>
+</div>
+</div>
+<button class="w-full sm:w-auto bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg px-5 py-2.5 rounded-lg cursor-not-allowed opacity-75" disabled="">
+          Perlu 55 Mata Lagi
+        </button>
+</article>
+</section>
+</main>
+<!-- Toast Notification -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden bg-primary text-on-primary px-5 py-3 rounded-full shadow-md flex items-center gap-2 font-label-md text-label-md" id="toast">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span id="toast-message">Berjaya ditebus!</span>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 bg-surface-container-lowest border-t border-surface-container-highest">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1.5 hover:bg-surface-container rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined text-[22px]">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Utama</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container/25 text-primary rounded-lg px-4 py-1.5 transition-colors" href="#">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">redeem</span>
+<span class="font-label-sm text-label-sm mt-0.5 font-semibold">Tebus</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1.5 hover:bg-surface-container rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined text-[22px]">receipt_long</span>
+<span class="font-label-sm text-label-sm mt-0.5">Rekod</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1.5 hover:bg-surface-container rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined text-[22px]">admin_panel_settings</span>
+<span class="font-label-sm text-label-sm mt-0.5">Admin</span>
+</a>
+</nav>
+<script>
+  let currentBalance = 145;
+  function redeemReward(name, cost) {
+    if (currentBalance >= cost) {
+      currentBalance -= cost;
+      document.getElementById('balance-display').textContent = currentBalance;
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = `${name} berjaya ditebus!`;
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2500);
+    }
+  }
+</script>
+</body></html>

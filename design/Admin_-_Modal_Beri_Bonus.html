@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ms"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TimeBank - Beri Bonus</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed-variant": "#245100",
+            "surface-tint": "#326b00",
+            "primary-fixed-dim": "#8adb53",
+            "tertiary-fixed-dim": "#c0c1ff",
+            "secondary": "#735c00",
+            "on-secondary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "surface-variant": "#e6e2da",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-fixed": "#04006d",
+            "surface-container-highest": "#e6e2da",
+            "tertiary": "#4f54b4",
+            "on-primary-fixed": "#0a2000",
+            "on-error-container": "#93000a",
+            "outline": "#717a67",
+            "inverse-surface": "#31302b",
+            "surface-dim": "#dddad2",
+            "tertiary-container": "#abaeff",
+            "inverse-primary": "#8adb53",
+            "primary-container": "#7ac943",
+            "surface-bright": "#fdf9f1",
+            "on-tertiary-fixed-variant": "#373a9b",
+            "primary-fixed": "#a5f86c",
+            "on-surface": "#1c1c17",
+            "secondary-container": "#fed01b",
+            "surface-container": "#f1ede6",
+            "background": "#fdf9f1",
+            "error-container": "#ffdad6",
+            "outline-variant": "#c0cab4",
+            "error": "#ba1a1a",
+            "on-secondary-fixed-variant": "#574500",
+            "on-primary-container": "#245100",
+            "secondary-fixed": "#ffe083",
+            "inverse-on-surface": "#f4f0e8",
+            "on-secondary-container": "#6f5900",
+            "primary": "#326b00",
+            "on-background": "#1c1c1a",
+            "secondary-fixed-dim": "#eec200",
+            "surface-container-high": "#ece8e0",
+            "surface-container-low": "#f7f3eb",
+            "on-surface-variant": "#414939",
+            "tertiary-fixed": "#e1e0ff",
+            "surface": "#fdf9f1",
+            "on-primary": "#ffffff",
+            "on-tertiary-container": "#373a9b",
+            "on-secondary-fixed": "#231b00",
+            "on-error": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "space-sm": "0.5rem",
+            "margin": "1.25rem",
+            "gutter": "1rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "title-lg": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "700" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex justify-center">
+<!-- Mobile App Viewport Container -->
+<div class="relative w-full max-w-[430px] min-h-screen bg-surface overflow-hidden shadow-xl flex flex-col">
+<!-- BACKGROUND SCREEN: Admin (Semakan Mak Ayah) -->
+<div aria-hidden="true" class="flex-1 flex flex-col pb-24 select-none pointer-events-none">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-inverse-surface flex justify-between items-center w-full px-5 py-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed overflow-hidden border-2 border-primary-container flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="A cheerful flat-vector illustrated avatar of a smiling 11-year-old boy named Adam with messy brown hair, wearing a bright emerald green t-shirt. Clean minimalist light-mode aesthetic with a soft cream and mint background, playful Duolingo-inspired gamified style, warm friendly lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTUSNEvP7f6vBrbfE1SgrMRCSz4GuPo-HeR4uscnrxapc7Lue1YafYrH3bHaoJUgPLj1sk86cTdHoBizbcVE_Ie9ymYZCRvaQxk1OoMjp4opvsabOLCk1u4h3D06RMr7J6QgyY2RKuyEhXpc8D-nYOfe7p93hNF6XGXRsD6xXo0wZtnRAVL96ntEqPejoANzmoIs9esnPP_y1ga4DOyRtiNsqrnaveiU5PYDtFSsM"/>
+</div>
+<span class="font-headline-md text-headline-md font-extrabold tracking-tight text-primary dark:text-inverse-primary">TimeBank</span>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<!-- Admin Content Preview -->
+<main class="px-5 pt-2 space-y-5">
+<div class="flex items-center justify-between">
+<div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Semakan Mak Ayah</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Urus rutin &amp; ganjaran anak</p>
+</div>
+<span class="px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">Mod Ibu Bapa</span>
+</div>
+<!-- Child Summary Card -->
+<div class="bg-surface-container-lowest rounded-[20px] p-4 border-2 border-surface-container flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center font-headline-sm text-headline-sm text-on-secondary-fixed">A</div>
+<div>
+<p class="font-title-lg text-title-lg text-on-surface">Adam (11 Tahun)</p>
+<p class="font-body-sm text-body-sm text-primary">Baki Semasa: 125 Mata</p>
+</div>
+</div>
+<div class="bg-secondary-container text-on-secondary-fixed px-3 py-1.5 rounded-full font-label-md text-label-md">
+            + Beri Bonus
+          </div>
+</div>
+<!-- Pending Approvals List -->
+<div class="space-y-3">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Menunggu Pengesahan</h2>
+<div class="bg-surface-container-lowest rounded-[16px] p-4 border-2 border-surface-container flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-[14px] bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Siapkan Kerja Sekolah</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">10 minit lalu • +15 Mata</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary">check_circle</span>
+</div>
+<div class="bg-surface-container-lowest rounded-[16px] p-4 border-2 border-surface-container flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-[14px] bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">bed</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Kemas Bilik Tidur</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">1 jam lalu • +10 Mata</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary">check_circle</span>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] z-10 bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none flex justify-around items-center px-2 py-2">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Utama</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5" href="#">
+<span class="material-symbols-outlined">redeem</span>
+<span class="font-label-sm text-label-sm mt-0.5">Tebus</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-label-sm text-label-sm mt-0.5">Rekod</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container/20 dark:bg-primary/20 text-primary dark:text-inverse-primary rounded-full px-4 py-1.5" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">admin_panel_settings</span>
+<span class="font-label-sm text-label-sm mt-0.5">Admin</span>
+</a>
+</nav>
+</div>
+<!-- DIMMED BACKDROP OVERLAY -->
+<div class="fixed inset-0 z-40 bg-on-surface/50 backdrop-blur-[2px] flex items-center justify-center p-4">
+<!-- MODAL CARD: Beri Bonus -->
+<div aria-labelledby="modal-title" aria-modal="true" class="w-full max-w-[390px] bg-[#fdf9f1] rounded-[24px] p-5 shadow-xl border-2 border-[#e6e2da] relative" role="dialog">
+<!-- Close Button "X" Top Right -->
+<button aria-label="Tutup" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-[#f1ede6] hover:bg-[#e6e2da] flex items-center justify-center text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<!-- Modal Header: Cheerful Star/Gift Icon & Bold Title -->
+<div class="flex flex-col items-center text-center pt-1 pb-4">
+<div class="w-16 h-16 rounded-[20px] bg-[#fed01b] flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-[#231b00] text-[34px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface" id="modal-title">Beri Bonus</h2>
+<!-- Recipient Pill -->
+<div class="mt-2.5 inline-flex items-center gap-2 bg-[#f1ede6] border border-[#c0cab4]/60 rounded-full pl-1.5 pr-3.5 py-1">
+<div class="w-6 h-6 rounded-full bg-primary-fixed overflow-hidden border border-primary-container flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="A cute flat-vector portrait avatar of an 11-year-old boy named Adam smiling cheerfully, wearing a bright green shirt against a soft mint background. Minimalist gamified UI illustration style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv_REZiUaasEjTLiDNmGIS2PFGTVj_T2-qiaIxsY_HtL6APhVbGB1eBwHUppCr3QkADOd2qm6qwMe7pu14xLFNZYbWVtoSnZZFeEvlrptT1ULSlb_G5kX_uDHxRzSHoRPXm7pHbOVr8s5cmclpF9AF73nyQpbPmA7EY5YZAu8fSZx0Qk6OuquAcvFtyYort4rRJ4M5YmDlwQvM5mRsouG0VXz7NEWeaKioXc0FBCw"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Untuk: Adam – 11 Tahun</span>
+</div>
+</div>
+<!-- Section 1: Quick-Select Bonus Points -->
+<div class="space-y-2.5 mb-5">
+<label class="block font-label-md text-label-md text-on-surface-variant">Pilih Jumlah Mata</label>
+<div class="grid grid-cols-4 gap-2" id="points-grid">
+<button class="point-pill py-2.5 px-1 rounded-[14px] bg-white border-2 border-[#e6e2da] text-on-surface font-label-md text-label-md text-center hover:bg-[#f7f3eb] transition-colors" data-points="5" type="button">
+              +5 Mata
+            </button>
+<button class="point-pill py-2.5 px-1 rounded-[14px] bg-[#fed01b] border-2 border-[#eec200] text-[#231b00] font-label-md text-label-md text-center transition-colors" data-points="10" type="button">
+              +10 Mata
+            </button>
+<button class="point-pill py-2.5 px-1 rounded-[14px] bg-white border-2 border-[#e6e2da] text-on-surface font-label-md text-label-md text-center hover:bg-[#f7f3eb] transition-colors" data-points="20" type="button">
+              +20 Mata
+            </button>
+<button class="point-pill py-2.5 px-1 rounded-[14px] bg-white border-2 border-[#e6e2da] text-on-surface font-label-md text-label-md text-center hover:bg-[#f7f3eb] transition-colors" data-points="50" type="button">
+              +50 Mata
+            </button>
+</div>
+<!-- Custom Amount Input -->
+<div class="relative mt-2">
+<input class="w-full rounded-[14px] border-2 border-[#e6e2da] bg-white px-4 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-[#7ac943] focus:bg-white focus:outline-none focus:ring-0 transition-colors" id="custom-points" max="500" min="1" placeholder="Atau masukkan jumlah lain" type="number"/>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 font-label-sm text-label-sm text-outline">Mata</span>
+</div>
+</div>
+<!-- Section 2: Reason / Note Input -->
+<div class="space-y-2.5 mb-6">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="bonus-reason">Sebab Bonus</label>
+<input class="w-full rounded-[14px] border-2 border-[#e6e2da] bg-white px-4 py-3 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-[#7ac943] focus:bg-white focus:outline-none focus:ring-0 transition-colors" id="bonus-reason" placeholder="Tolong lipat baju dengan kemas" type="text"/>
+<!-- Quick Suggestion Chips -->
+<div class="flex flex-wrap gap-1.5 pt-0.5">
+<button class="reason-chip px-3 py-1 rounded-full bg-[#f1ede6] hover:bg-[#ffe083]/70 border border-[#c0cab4]/60 font-label-sm text-label-sm text-on-surface-variant transition-colors" type="button">
+              Tolong Ibu/Ayah
+            </button>
+<button class="reason-chip px-3 py-1 rounded-full bg-[#f1ede6] hover:bg-[#ffe083]/70 border border-[#c0cab4]/60 font-label-sm text-label-sm text-on-surface-variant transition-colors" type="button">
+              Rajin Mengemas
+            </button>
+<button class="reason-chip px-3 py-1 rounded-full bg-[#f1ede6] hover:bg-[#ffe083]/70 border border-[#c0cab4]/60 font-label-sm text-label-sm text-on-surface-variant transition-colors" type="button">
+              Baca Buku
+            </button>
+</div>
+</div>
+<!-- Section 3: Action Buttons -->
+<div class="space-y-2">
+<button class="w-full py-3.5 px-5 rounded-[14px] bg-[#7ac943] hover:bg-[#6db838] active:scale-[0.99] text-white font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all" id="submit-bonus-btn" type="button">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">redeem</span>
+<span id="submit-btn-text">Hantar Bonus (+10 Mata)</span>
+</button>
+<button class="w-full py-2.5 rounded-[14px] font-label-md text-label-md text-on-surface-variant hover:bg-[#f1ede6] transition-colors" type="button">
+            Batal
+          </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+    const pointPills = document.querySelectorAll('.point-pill');
+    const customInput = document.getElementById('custom-points');
+    const submitBtnText = document.getElementById('submit-btn-text');
+    const reasonInput = document.getElementById('bonus-reason');
+    const reasonChips = document.querySelectorAll('.reason-chip');
+
+    function setActivePill(selectedPill) {
+      pointPills.forEach(pill => {
+        pill.classList.remove('bg-[#fed01b]', 'border-[#eec200]', 'text-[#231b00]');
+        pill.classList.add('bg-white', 'border-[#e6e2da]', 'text-on-surface');
+      });
+      if (selectedPill) {
+        selectedPill.classList.remove('bg-white', 'border-[#e6e2da]', 'text-on-surface');
+        selectedPill.classList.add('bg-[#fed01b]', 'border-[#eec200]', 'text-[#231b00]');
+      }
+    }
+
+    pointPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        setActivePill(pill);
+        customInput.value = '';
+        const pts = pill.getAttribute('data-points');
+        submitBtnText.textContent = `Hantar Bonus (+${pts} Mata)`;
+      });
+    });
+
+    customInput.addEventListener('input', () => {
+      const val = parseInt(customInput.value, 10);
+      if (val > 0) {
+        setActivePill(null);
+        submitBtnText.textContent = `Hantar Bonus (+${val} Mata)`;
+      } else {
+        submitBtnText.textContent = 'Hantar Bonus';
+      }
+    });
+
+    reasonChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        reasonInput.value = chip.textContent.trim();
+        reasonInput.focus();
+      });
+    });
+  </script>
+</body></html>

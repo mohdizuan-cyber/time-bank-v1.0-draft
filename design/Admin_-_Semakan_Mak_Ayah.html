@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ms"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TimeBank - Semakan Mak Ayah</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-container": "#245100",
+            "surface-bright": "#fdf9f1",
+            "background": "#fdf9f1",
+            "primary": "#326b00",
+            "surface-container": "#f1ede6",
+            "on-secondary-container": "#720038",
+            "surface-tint": "#326b00",
+            "primary-container": "#7ac943",
+            "on-secondary-fixed-variant": "#8a1148",
+            "error": "#ba1a1a",
+            "on-primary-fixed": "#0a2000",
+            "inverse-on-surface": "#f4f0e8",
+            "on-surface-variant": "#414939",
+            "on-error": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "on-surface": "#1c1c17",
+            "secondary-fixed": "#ffd9e1",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed-dim": "#c0c1ff",
+            "secondary": "#a92e5f",
+            "surface-container-high": "#ece8e0",
+            "on-tertiary-fixed-variant": "#373a9b",
+            "on-secondary-fixed": "#3f001c",
+            "outline-variant": "#c0cab4",
+            "primary-fixed": "#a5f86c",
+            "on-error-container": "#93000a",
+            "error-container": "#ffdad6",
+            "secondary-container": "#fe70a1",
+            "tertiary-container": "#abaeff",
+            "surface-container-highest": "#e6e2da",
+            "primary-fixed-dim": "#8adb53",
+            "on-secondary": "#ffffff",
+            "on-tertiary-fixed": "#04006d",
+            "surface-variant": "#e6e2da",
+            "outline": "#717a67",
+            "secondary-fixed-dim": "#ffb1c6",
+            "on-tertiary-container": "#373a9b",
+            "tertiary-fixed": "#e1e0ff",
+            "surface-dim": "#dddad2",
+            "surface": "#fdf9f1",
+            "on-primary": "#ffffff",
+            "inverse-primary": "#8adb53",
+            "inverse-surface": "#31302b",
+            "on-primary-fixed-variant": "#245100",
+            "tertiary": "#4f54b4",
+            "surface-container-low": "#f7f3eb",
+            "on-background": "#1c1c17"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "margin": "1.25rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "title-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "title-md": ["Plus Jakarta Sans", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "sans-serif"]
+          },
+          "fontSize": {
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-28 antialiased">
+<header class="bg-surface dark:bg-inverse-surface flex justify-between items-center w-full px-5 py-3.5 sticky top-0 z-40">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container bg-[#ffd84d] flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A cheerful flat-vector style avatar illustration of an 11-year-old Malaysian boy named Adam smiling warmly, wearing a bright emerald green t-shirt against a soft warm yellow background. The aesthetic is playful, clean, and gamified like Duolingo, using crisp lines and vibrant light-mode colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEEStqydStU0qASDng4AuL5cxUDvEBD4P8BvMzszIJSlTGOwQArMD8b1xy0NEbVJVI48a2z4vT2cRY1Ejxe9m2b38SVBm2CPPpftjewUPyXmlIsSdsoUneySH0lpeHBsoCknBtjxbuK_pXskqHg5aEol1daZyJXzQGjrVVwBSOaNLMPgMUPcxpnVuUN92kOgPHMtFCHbHAg1zihCLutvkPicBVoUQsK6uNxixSDoQ"/>
+</div>
+<span class="font-headline-md text-headline-md text-primary dark:text-inverse-primary tracking-tight font-bold">TimeBank</span>
+</div>
+<div class="hidden md:flex items-center gap-2">
+<a class="text-on-surface-variant dark:text-surface-variant hover:bg-surface-container transition-colors px-4 py-2 rounded-full font-label-md text-label-md" href="#">Utama</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:bg-surface-container transition-colors px-4 py-2 rounded-full font-label-md text-label-md" href="#">Tebus</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:bg-surface-container transition-colors px-4 py-2 rounded-full font-label-md text-label-md" href="#">Rekod</a>
+<a class="text-primary dark:text-inverse-primary font-bold bg-primary-container/25 px-4 py-2 rounded-full font-label-md text-label-md" href="#">Admin</a>
+</div>
+<button aria-label="Notifikasi" class="w-10 h-10 rounded-full bg-surface-container-lowest border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container absolute top-1.5 right-1.5 border-2 border-surface-container-lowest"></span>
+</button>
+</header>
+<main class="max-w-lg mx-auto px-margin pt-2 space-y-6">
+<section class="flex items-center justify-between gap-3">
+<div class="relative flex-1">
+<button class="w-full flex items-center justify-between gap-2 bg-surface-container-lowest border border-outline-variant rounded-xl px-4 py-3 text-on-surface hover:bg-surface-container-low transition-colors" id="childSwitcherBtn" type="button">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container flex-shrink-0"></span>
+<span class="font-label-lg text-label-lg truncate" id="selectedChildText">Adam - 11 Tahun</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant flex-shrink-0">expand_more</span>
+</button>
+<div class="hidden absolute left-0 right-0 mt-2 bg-surface-container-lowest border border-outline-variant rounded-xl z-30 overflow-hidden" id="childDropdown">
+<button class="w-full text-left px-4 py-3 font-label-md text-label-md text-primary bg-primary-container/15 flex items-center justify-between" onclick="selectChild('Adam - 11 Tahun')" type="button">
+<span>Adam - 11 Tahun</span>
+<span class="material-symbols-outlined text-primary">check_circle</span>
+</button>
+<button class="w-full text-left px-4 py-3 font-label-md text-label-md text-on-surface hover:bg-surface-container-low transition-colors" onclick="selectChild('Sara - 8 Tahun')" type="button">
+<span>Sara - 8 Tahun</span>
+</button>
+</div>
+</div>
+<button class="bg-[#ffd84d] text-[#1c1c17] rounded-xl px-4 py-3 font-label-lg text-label-lg flex items-center gap-1.5 flex-shrink-0 hover:brightness-95 transition-all" id="bonusBtn" type="button">
+<span>+ Beri Bonus</span>
+</button>
+</section>
+<section class="space-y-4">
+<div class="flex items-center justify-between">
+<h1 class="font-headline-sm text-headline-sm text-on-surface">Menunggu Semakan (1)</h1>
+<span class="bg-[#ffd84d]/40 text-on-surface px-3 py-1 rounded-full font-label-sm text-label-sm">
+          Mod Mak Ayah
+        </span>
+</div>
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 space-y-4" id="reviewCard">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-start gap-3">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed flex items-center justify-center text-tertiary flex-shrink-0">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">cleaning_services</span>
+</div>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">Basuh Pinggan Lepas Makan (+15 Mata)</h2>
+<div class="flex items-center gap-1.5 mt-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-body-md">schedule</span>
+<span>Dihantar pada 2:10 PM</span>
+</div>
+</div>
+</div>
+</div>
+<div class="relative rounded-lg overflow-hidden border border-surface-container-high bg-surface-container-low aspect-[16/10]">
+<img class="w-full h-full object-cover" data-alt="A bright, crisp, real-life photograph of a spotless, clean modern kitchen sink with neatly stacked washed plates and bowls on a drying rack. Soft natural daylight streams through a nearby kitchen window, highlighting sparkling clean stainless steel and fresh white ceramic dishes. Warm, inviting family home atmosphere matching a cheerful light-mode UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAStsc2_IHLKPPTWC-COU0xe5N0UzFqcVYNGYyxpVXb3YlC_q3CuSHjNF0hzJHdwnfP9Aw8icTNnQdfLEpaTThqpZxrvWxFdr7K-9mzzUgr_FJ1hZ2b8_lh-jTsi6-f5ywRFiIFuPOIx8r036Q4RSS8Cut6CkJwFcr_dtW4lhaw5oEf4Yki496Ni-Ga0APwSyn9jrZwIlXiP6GSSQpNi7PwDzkbt0_Flg6_MOezkm4"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/95 px-3 py-1 rounded-full flex items-center gap-1.5 border border-outline-variant/60">
+<span class="material-symbols-outlined text-primary text-body-md">photo_camera</span>
+<span class="font-label-sm text-label-sm text-on-surface">Bukti Gambar</span>
+</div>
+</div>
+</article>
+<div class="grid grid-cols-2 gap-3 pt-1" id="actionButtons">
+<button class="bg-primary-container text-on-primary-fixed rounded-xl py-3.5 px-4 font-label-lg text-label-lg flex items-center justify-center gap-2 hover:brightness-95 transition-all" id="approveBtn" type="button">
+<span class="material-symbols-outlined">check_circle</span>
+<span>Lulus (+15)</span>
+</button>
+<button class="bg-secondary-container text-on-secondary-fixed rounded-xl py-3.5 px-4 font-label-lg text-label-lg flex items-center justify-center gap-2 hover:brightness-95 transition-all" id="rejectBtn" type="button">
+<span class="material-symbols-outlined">cancel</span>
+<span>Tolak &amp; Penalti</span>
+</button>
+</div>
+<div class="hidden rounded-xl p-4 border flex items-center justify-between gap-3" id="feedbackBanner">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-headline-md" id="feedbackIcon"></span>
+<div>
+<p class="font-label-lg text-label-lg" id="feedbackTitle"></p>
+<p class="font-body-sm text-body-sm" id="feedbackSubtitle"></p>
+</div>
+</div>
+<button class="font-label-sm text-label-sm underline" onclick="resetReview()" type="button">Set Semula</button>
+</div>
+</section>
+</main>
+<nav class="md:hidden bg-surface-container-lowest dark:bg-inverse-surface border-t border-surface-container-high fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5 hover:bg-surface-container dark:hover:bg-surface-variant/10 transition-colors rounded-full" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Utama</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5 hover:bg-surface-container dark:hover:bg-surface-variant/10 transition-colors rounded-full" href="#">
+<span class="material-symbols-outlined">redeem</span>
+<span class="font-label-sm text-label-sm mt-0.5">Tebus</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5 hover:bg-surface-container dark:hover:bg-surface-variant/10 transition-colors rounded-full" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-label-sm text-label-sm mt-0.5">Rekod</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container/25 dark:bg-primary/20 text-primary dark:text-inverse-primary rounded-full px-4 py-1.5 transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">admin_panel_settings</span>
+<span class="font-label-sm text-label-sm mt-0.5">Admin</span>
+</a>
+</nav>
+<script>
+    const childSwitcherBtn = document.getElementById('childSwitcherBtn');
+    const childDropdown = document.getElementById('childDropdown');
+    const selectedChildText = document.getElementById('selectedChildText');
+
+    childSwitcherBtn.addEventListener('click', () => {
+      childDropdown.classList.toggle('hidden');
+    });
+
+    function selectChild(name) {
+      selectedChildText.textContent = name;
+      childDropdown.classList.add('hidden');
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!childSwitcherBtn.contains(e.target) && !childDropdown.contains(e.target)) {
+        childDropdown.classList.add('hidden');
+      }
+    });
+
+    const approveBtn = document.getElementById('approveBtn');
+    const rejectBtn = document.getElementById('rejectBtn');
+    const actionButtons = document.getElementById('actionButtons');
+    const feedbackBanner = document.getElementById('feedbackBanner');
+    const feedbackIcon = document.getElementById('feedbackIcon');
+    const feedbackTitle = document.getElementById('feedbackTitle');
+    const feedbackSubtitle = document.getElementById('feedbackSubtitle');
+
+    approveBtn.addEventListener('click', () => {
+      actionButtons.classList.add('hidden');
+      feedbackBanner.className = 'rounded-xl p-4 border border-primary-container bg-primary-container/20 text-on-primary-fixed flex items-center justify-between gap-3';
+      feedbackIcon.textContent = 'celebration';
+      feedbackTitle.textContent = 'Diluluskan! +15 Mata';
+      feedbackSubtitle.textContent = 'Baki masa Adam telah dikemas kini.';
+      feedbackBanner.classList.remove('hidden');
+    });
+
+    rejectBtn.addEventListener('click', () => {
+      actionButtons.classList.add('hidden');
+      feedbackBanner.className = 'rounded-xl p-4 border border-secondary-container bg-secondary-container/25 text-on-secondary-fixed flex items-center justify-between gap-3';
+      feedbackIcon.textContent = 'info';
+      feedbackTitle.textContent = 'Tugas Ditolak';
+      feedbackSubtitle.textContent = 'Notifikasi penalti telah dihantar kepada Adam.';
+      feedbackBanner.classList.remove('hidden');
+    });
+
+    function resetReview() {
+      feedbackBanner.classList.add('hidden');
+      actionButtons.classList.remove('hidden');
+    }
+  </script>
+</body></html>

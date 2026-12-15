@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ms"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TimeBank - Rekod</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-container": "#245100",
+            "surface-bright": "#fdf9f1",
+            "background": "#fdf9f1",
+            "primary": "#326b00",
+            "surface-container": "#f1ede6",
+            "on-secondary-container": "#720038",
+            "surface-tint": "#326b00",
+            "primary-container": "#7ac943",
+            "on-secondary-fixed-variant": "#8a1148",
+            "error": "#ba1a1a",
+            "on-primary-fixed": "#0a2000",
+            "inverse-on-surface": "#f4f0e8",
+            "on-surface-variant": "#414939",
+            "on-error": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "on-surface": "#1c1c17",
+            "secondary-fixed": "#ffd9e1",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed-dim": "#c0c1ff",
+            "secondary": "#a92e5f",
+            "surface-container-high": "#ece8e0",
+            "on-tertiary-fixed-variant": "#373a9b",
+            "on-secondary-fixed": "#3f001c",
+            "outline-variant": "#c0cab4",
+            "primary-fixed": "#a5f86c",
+            "on-error-container": "#93000a",
+            "error-container": "#ffdad6",
+            "secondary-container": "#fe70a1",
+            "tertiary-container": "#abaeff",
+            "surface-container-highest": "#e6e2da",
+            "primary-fixed-dim": "#8adb53",
+            "on-secondary": "#ffffff",
+            "on-tertiary-fixed": "#04006d",
+            "surface-variant": "#e6e2da",
+            "outline": "#717a67",
+            "secondary-fixed-dim": "#ffb1c6",
+            "on-tertiary-container": "#373a9b",
+            "tertiary-fixed": "#e1e0ff",
+            "surface-dim": "#dddad2",
+            "surface": "#fdf9f1",
+            "on-primary": "#ffffff",
+            "inverse-primary": "#8adb53",
+            "inverse-surface": "#31302b",
+            "on-primary-fixed-variant": "#245100",
+            "tertiary": "#4f54b4",
+            "surface-container-low": "#f7f3eb",
+            "on-background": "#1c1c17"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "margin": "1.25rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg-mobile": ["Plus Jakarta Sans", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "title-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "title-md": ["Plus Jakarta Sans", "sans-serif"]
+          },
+          "fontSize": {
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "title-lg": ["16px", { "lineHeight": "22px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body-md text-body-md min-h-screen pb-24 antialiased">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm border-b border-outline-variant/40 flex justify-between items-center w-full px-5 py-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container bg-secondary-fixed flex items-center justify-center shrink-0">
+<img alt="Child profile avatar" class="w-full h-full object-cover" data-alt="A cheerful flat-vector style avatar illustration of a smiling kid with bright eyes and playful hair, set against a soft pastel yellow background, matching a friendly gamified mobile app aesthetic with clean lines and vibrant colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqXF3j1bmX_7Kwv9sL9PSZ5lK26pMnXplbIYZXDhXdTszaM_2foRtl3QgBnJTqKjmTIwfpp9-dSOM9tIcgCYgyEq4jZ0sR6mUNilrTTcSDUNadwl8jllO0kHEOw4MOCUqZXrLiTn6QJmBKZkEjUSauvcVO1-zBk8oW0_8SIP1IsClNa8iD6qBmCpyRTt3yVVvV4w1S3bprLVBhIigsKNHusnLbpx7kt4hiijDehP0"/>
+</div>
+<span class="font-headline-md text-headline-md text-primary font-extrabold tracking-tight">TimeBank</span>
+</div>
+<button aria-label="notifications" class="w-10 h-10 rounded-full bg-surface-container-lowest border border-outline-variant/50 flex items-center justify-center text-on-surface-variant hover:bg-surface-container active:scale-95 transition-all duration-150" type="button">
+<span class="material-symbols-outlined text-on-surface-variant">notifications</span>
+</button>
+</header>
+<main class="max-w-md mx-auto px-5 pt-4 space-y-5">
+<!-- Page Title & Bento Summary -->
+<section class="space-y-3.5">
+<div class="flex items-center justify-between">
+<div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Rekod</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Penyata mata &amp; aktiviti harian</p>
+</div>
+<div class="bg-primary-fixed/50 text-on-primary-container px-3.5 py-1.5 rounded-full flex items-center gap-1.5 border border-primary-container/40">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+<span class="font-label-md text-label-md text-primary">145 Mata</span>
+</div>
+</div>
+<!-- Mini Bento Stats -->
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-primary-container text-on-primary-fixed rounded-xl p-3.5 flex items-center justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-on-primary-fixed/80">Mata Masuk</p>
+<p class="font-headline-sm text-headline-sm text-on-primary-fixed font-bold">+30 Mata</p>
+</div>
+<div class="w-9 h-9 rounded-full bg-on-primary-fixed/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-fixed" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+</div>
+</div>
+<div class="bg-tertiary text-on-tertiary rounded-xl p-3.5 flex items-center justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-on-tertiary/85">Tebus &amp; Penalti</p>
+<p class="font-headline-sm text-headline-sm text-on-tertiary font-bold">-45 Mata</p>
+</div>
+<div class="w-9 h-9 rounded-full bg-on-tertiary/15 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary" style="font-variation-settings: 'FILL' 1;">trending_down</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter Pills -->
+<section aria-label="Penapis Rekod">
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1" id="filter-container">
+<button class="filter-pill shrink-0 px-4 py-1.5 rounded-full font-label-md text-label-md bg-primary text-on-primary transition-all duration-150" data-filter="semua" type="button">
+          Semua
+        </button>
+<button class="filter-pill shrink-0 px-4 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant/60 hover:bg-surface-container transition-all duration-150" data-filter="masuk" type="button">
+          Masuk
+        </button>
+<button class="filter-pill shrink-0 px-4 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant/60 hover:bg-surface-container transition-all duration-150" data-filter="bonus" type="button">
+          Bonus
+        </button>
+<button class="filter-pill shrink-0 px-4 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant/60 hover:bg-surface-container transition-all duration-150" data-filter="penalti" type="button">
+          Penalti
+        </button>
+<button class="filter-pill shrink-0 px-4 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant/60 hover:bg-surface-container transition-all duration-150" data-filter="tebus" type="button">
+          Tebus
+        </button>
+</div>
+</section>
+<!-- Transaction List -->
+<section class="space-y-4">
+<!-- Group: Hari ini -->
+<div class="space-y-2.5" data-group="hari-ini">
+<h2 class="font-label-md text-label-md text-on-surface-variant px-0.5 uppercase tracking-wider">Hari ini</h2>
+<!-- Item 1: Solat Zuhur On Time (Masuk - Lime Green) -->
+<div class="transaction-card bg-surface-container-lowest rounded-lg p-3.5 border border-outline-variant/30 border-l-4 border-l-[#7ac943] flex items-center justify-between gap-3 transition-all duration-150" data-category="masuk">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-lg bg-[#7ac943]/15 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">mosque</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-lg text-title-lg text-on-surface truncate">Solat Zuhur On Time</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hari ini, 1:45 PM</p>
+</div>
+</div>
+<span class="shrink-0 font-label-lg text-label-lg text-primary font-bold">
+            +20 Mata
+          </span>
+</div>
+<!-- Item 2: Bonus Mak: Tolong Lipat Baju (Bonus - Yellow) -->
+<div class="transaction-card bg-surface-container-lowest rounded-lg p-3.5 border border-outline-variant/30 border-l-4 border-l-[#facc15] flex items-center justify-between gap-3 transition-all duration-150" data-category="bonus">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-lg bg-[#facc15]/20 text-[#9a6b00] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-lg text-title-lg text-on-surface truncate">Bonus Mak: Tolong Lipat Baju</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hari ini, 10:00 AM</p>
+</div>
+</div>
+<span class="shrink-0 font-label-lg text-label-lg text-[#9a6b00] font-bold">
+            +10 Mata
+          </span>
+</div>
+</div>
+<!-- Group: Semalam -->
+<div class="space-y-2.5" data-group="semalam">
+<h2 class="font-label-md text-label-md text-on-surface-variant px-0.5 uppercase tracking-wider">Semalam</h2>
+<!-- Item 3: Tebus: Masa Skrin 30 Minit (Tebus - Royal Blue) -->
+<div class="transaction-card bg-surface-container-lowest rounded-lg p-3.5 border border-outline-variant/30 border-l-4 border-l-[#4f54b4] flex items-center justify-between gap-3 transition-all duration-150" data-category="tebus">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-lg bg-[#4f54b4]/15 text-tertiary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">tv</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-lg text-title-lg text-on-surface truncate">Tebus: Masa Skrin 30 Minit</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Semalam, 8:30 PM</p>
+</div>
+</div>
+<span class="shrink-0 font-label-lg text-label-lg text-tertiary font-bold">
+            -30 Mata
+          </span>
+</div>
+<!-- Item 4: Penalti: Gambar Katil Tak Kemas (Penalti - Coral Pink) -->
+<div class="transaction-card bg-surface-container-lowest rounded-lg p-3.5 border border-outline-variant/30 border-l-4 border-l-[#fe70a1] flex items-center justify-between gap-3 transition-all duration-150" data-category="penalti">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-lg bg-[#fe70a1]/20 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">bed</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-lg text-title-lg text-on-surface truncate">Penalti: Gambar Katil Tak Kemas</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Semalam, 4:00 PM</p>
+</div>
+</div>
+<span class="shrink-0 font-label-lg text-label-lg text-secondary font-bold">
+            -15 Mata
+          </span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 bg-surface-container-lowest border-t border-outline-variant/40">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1.5 rounded-full hover:bg-surface-container transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Utama</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1.5 rounded-full hover:bg-surface-container transition-colors" href="#">
+<span class="material-symbols-outlined">redeem</span>
+<span class="font-label-sm text-label-sm">Tebus</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-fixed/50 text-primary rounded-full px-4 py-1.5 transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<span class="font-label-sm text-label-sm font-semibold">Rekod</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1.5 rounded-full hover:bg-surface-container transition-colors" href="#">
+<span class="material-symbols-outlined">admin_panel_settings</span>
+<span class="font-label-sm text-label-sm">Admin</span>
+</a>
+</nav>
+<script>
+    const filterButtons = document.querySelectorAll('.filter-pill');
+    const transactionCards = document.querySelectorAll('.transaction-card');
+    const groups = document.querySelectorAll('[data-group]');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const filter = button.getAttribute('data-filter');
+
+        filterButtons.forEach(btn => {
+          btn.classList.remove('bg-primary', 'text-on-primary');
+          btn.classList.add('bg-surface-container-lowest', 'text-on-surface-variant', 'border', 'border-outline-variant/60');
+        });
+
+        button.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant', 'border', 'border-outline-variant/60');
+        button.classList.add('bg-primary', 'text-on-primary');
+
+        transactionCards.forEach(card => {
+          if (filter === 'semua' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+
+        groups.forEach(group => {
+          const visibleCards = Array.from(group.querySelectorAll('.transaction-card')).some(c => c.style.display !== 'none');
+          group.style.display = visibleCards ? 'block' : 'none';
+        });
+      });
+    });
+  </script>
+</body></html>
