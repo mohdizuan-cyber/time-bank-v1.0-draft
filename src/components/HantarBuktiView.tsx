@@ -71,7 +71,7 @@ export const HantarBuktiView: React.FC = () => {
             <span className="material-symbols-outlined text-[20px]">arrow_back</span>
           </button>
 
-          <div className="inline-flex items-center gap-1.5 bg-primary-fixed text-on-primary-fixed-variant px-3.5 py-1.5 rounded-full">
+          <div className="inline-flex items-center gap-1.5 bg-gradient-to-r from-[#0b9c8a] via-[#0bb082] to-[#0cbd79] text-white px-3.5 py-1.5 rounded-full shadow-sm">
             <span className="material-symbols-outlined material-symbols-filled text-[16px]">
               stars
             </span>
@@ -116,8 +116,8 @@ export const HantarBuktiView: React.FC = () => {
           }}
           className={`relative w-full aspect-[4/5] max-h-[440px] rounded-xl flex flex-col items-center justify-center p-6 text-center overflow-hidden transition-colors ${
             capturedImage
-              ? 'bg-primary-fixed/15 border-2 border-solid border-primary-container'
-              : 'bg-surface-container-lowest border-2 border-dashed border-outline-variant hover:border-primary-container hover:bg-surface-container-low/50 cursor-pointer group'
+              ? 'bg-[#0bb082]/10 border-2 border-solid border-[#0bb082]'
+              : 'bg-surface-container-lowest border-2 border-dashed border-outline-variant hover:border-[#0bb082] hover:bg-surface-container-low/50 cursor-pointer group'
           }`}
         >
           {!capturedImage ? (
@@ -136,7 +136,7 @@ export const HantarBuktiView: React.FC = () => {
                   <rect fill="#4f54b4" height="44" rx="10" width="60" x="26" y="38" />
                   <path d="M42 38L47 30H65L70 38H42Z" fill="#4f54b4" />
                   <circle cx="56" cy="60" fill="#ffffff" r="14" />
-                  <circle cx="56" cy="60" fill="#7ac943" r="9" />
+                  <circle cx="56" cy="60" fill="#0bb082" r="9" />
                   <circle cx="75" cy="47" fill="#fe70a1" r="4" />
                 </svg>
               </div>
@@ -226,7 +226,7 @@ export const HantarBuktiView: React.FC = () => {
           className={`w-full min-h-[48px] py-3.5 px-6 rounded-xl font-bold text-sm flex items-center justify-center gap-2.5 transition-all cursor-pointer ${
             submittedNow
               ? 'bg-tertiary text-on-tertiary'
-              : 'bg-primary-container text-on-primary-fixed hover:brightness-105 active:scale-[0.98]'
+              : 'bg-gradient-to-r from-[#0b9c8a] via-[#0bb082] to-[#0cbd79] text-white hover:brightness-95 active:scale-[0.98]'
           }`}
         >
           <span className="material-symbols-outlined material-symbols-filled text-[20px]">

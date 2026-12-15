@@ -99,7 +99,7 @@ export const BonusModal: React.FC<BonusModalProps> = ({
 
           {/* Recipient Indicator */}
           <div className="mt-2.5 inline-flex items-center gap-2.5 bg-surface-container border border-outline-variant/60 rounded-full pl-1.5 pr-4 py-1">
-            <div className="w-9 h-9 rounded-full bg-primary-fixed overflow-hidden border border-primary-container shrink-0">
+            <div className="w-9 h-9 rounded-full bg-[#0bb082]/15 overflow-hidden border border-[#0bb082] shrink-0">
               <img
                 src={targetChild.avatar}
                 alt={targetChild.name}
@@ -147,7 +147,7 @@ export const BonusModal: React.FC<BonusModalProps> = ({
                 value={customPoints}
                 onChange={(e) => handleCustomChange(e.target.value)}
                 placeholder="Atau masukkan jumlah lain"
-                className="w-full rounded-[14px] border-2 border-surface-container-highest bg-surface-container-lowest px-4 py-2.5 pr-14 text-sm font-medium text-on-surface placeholder:text-outline focus:border-primary-container focus:outline-none transition-colors tabular-nums"
+                className="w-full rounded-[14px] border-2 border-surface-container-highest bg-surface-container-lowest px-4 py-2.5 pr-14 text-sm font-medium text-on-surface placeholder:text-outline focus:border-[#0bb082] focus:outline-none transition-colors tabular-nums"
               />
               <span className="absolute right-4 top-1/2 -translate-y-1/2 text-xs font-semibold text-outline">
                 Mata
@@ -169,7 +169,7 @@ export const BonusModal: React.FC<BonusModalProps> = ({
               value={reason}
               onChange={(e) => setReason(e.target.value)}
               placeholder="Tolong lipat baju dengan kemas"
-              className="w-full rounded-[14px] border-2 border-surface-container-highest bg-surface-container-lowest px-4 py-3 text-sm font-medium text-on-surface placeholder:text-outline focus:border-primary-container focus:outline-none transition-colors"
+              className="w-full rounded-[14px] border-2 border-surface-container-highest bg-surface-container-lowest px-4 py-3 text-sm font-medium text-on-surface placeholder:text-outline focus:border-[#0bb082] focus:outline-none transition-colors"
             />
             <div className="flex flex-wrap gap-1.5 pt-0.5">
               {SUGGESTED_REASONS.map((chip) => (
@@ -190,7 +190,7 @@ export const BonusModal: React.FC<BonusModalProps> = ({
             <button
               type="submit"
               disabled={activePoints <= 0}
-              className="w-full min-h-[48px] py-3.5 px-5 rounded-[14px] bg-primary-container hover:brightness-95 active:scale-[0.99] text-on-primary-fixed font-bold text-sm flex items-center justify-center gap-2 transition-all cursor-pointer disabled:opacity-50"
+              className="w-full min-h-[48px] py-3.5 px-5 rounded-[14px] bg-gradient-to-r from-[#0b9c8a] via-[#0bb082] to-[#0cbd79] hover:brightness-95 active:scale-[0.99] text-white font-bold text-sm flex items-center justify-center gap-2 transition-all cursor-pointer disabled:opacity-50"
             >
               <span className="material-symbols-outlined material-symbols-filled text-[20px]">
                 redeem

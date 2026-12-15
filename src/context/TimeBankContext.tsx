@@ -418,7 +418,7 @@ export const TimeBankProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       return false;
     }
     if (reward.monthlyLimit && usedCount >= reward.monthlyLimit) {
-      showToast('Had penebusan bulan ini telah dicapai.');
+      showToast('Had penebusan minggu ini telah dicapai.');
       return false;
     }
 

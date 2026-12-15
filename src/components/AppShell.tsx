@@ -60,7 +60,7 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
             onClick={() => handleTabChange('utama')}
             className="flex items-center gap-3.5 shrink-0 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg py-1 cursor-pointer"
           >
-            <div className="w-12 h-12 rounded-full overflow-hidden border-[2.5px] border-primary-container bg-secondary-fixed shadow-sm shrink-0">
+            <div className="w-12 h-12 rounded-full overflow-hidden border-[2.5px] border-[#0bb082] bg-secondary-fixed shadow-sm shrink-0">
               <img
                 src={activeChild.avatar}
                 alt={`Profil ${activeChild.name}`}
@@ -68,107 +68,13 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
                 className="w-full h-full object-cover"
               />
             </div>
-            <span className="relative inline-flex items-baseline pt-2.5 text-[30px] md:text-[34px] leading-none font-extrabold tracking-tight whitespace-nowrap shrink-0">
-              <span className="text-[#1b2738]">Point</span>
-              <span className="relative text-[#ffa216]">
-                Pay
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 96 52"
-                  className="pointer-events-none absolute -top-[18px] -right-1 w-[56px] h-[30px] md:w-[64px] md:h-[34px]"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  {/* Sparkles */}
-                  <path
-                    d="M63 5L64.5 9L68.5 10.5L64.5 12L63 16L61.5 12L57.5 10.5L61.5 9L63 5Z"
-                    fill="#F59E0B"
-                  />
-                  <path
-                    d="M73 11L74 13.5L76.5 14.5L74 15.5L73 18L72 15.5L69.5 14.5L72 13.5L73 11Z"
-                    fill="#F59E0B"
-                  />
-                  {/* +PTS */}
-                  <text
-                    x="69"
-                    y="27"
-                    fill="#FFA216"
-                    fontSize="11"
-                    fontWeight="800"
-                    fontFamily="Plus Jakarta Sans, sans-serif"
-                  >
-                    +PTS
-                  </text>
-                  {/* Waving Coin Arm */}
-                  <path
-                    d="M17 31C11 30 7 25 8 21C9 19 12 20 13 23C14 25 16 27 19 28"
-                    fill="#FBBF24"
-                    stroke="#242B35"
-                    strokeWidth="2.2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                  {/* Happy Gold Coin */}
-                  <circle
-                    cx="36"
-                    cy="29"
-                    r="16.5"
-                    fill="#F59E0B"
-                    stroke="#242B35"
-                    strokeWidth="2.4"
-                  />
-                  <circle
-                    cx="36"
-                    cy="29"
-                    r="12"
-                    fill="#FFD23F"
-                    stroke="#D97706"
-                    strokeWidth="1.5"
-                  />
-                  {/* Coin Face */}
-                  <circle cx="31.5" cy="27.5" r="2" fill="#242B35" />
-                  <circle cx="40.5" cy="27.5" r="2" fill="#242B35" />
-                  <circle cx="30.8" cy="26.8" r="0.6" fill="#FFFFFF" />
-                  <circle cx="39.8" cy="26.8" r="0.6" fill="#FFFFFF" />
-                  <ellipse cx="28.5" cy="30.5" rx="2.2" ry="1.3" fill="#FB7185" opacity="0.7" />
-                  <ellipse cx="43.5" cy="30.5" rx="2.2" ry="1.3" fill="#FB7185" opacity="0.7" />
-                  <path
-                    d="M33 32.5C33.8 35.2 38.2 35.2 39 32.5Z"
-                    fill="#242B35"
-                    stroke="#242B35"
-                    strokeWidth="1"
-                    strokeLinejoin="round"
-                  />
-                  {/* Peeking Coin in Wallet */}
-                  <circle
-                    cx="63"
-                    cy="30"
-                    r="7"
-                    fill="#FFD23F"
-                    stroke="#242B35"
-                    strokeWidth="2.2"
-                  />
-                  {/* Emerald Green Wallet */}
-                  <rect
-                    x="51"
-                    y="31"
-                    width="26"
-                    height="17"
-                    rx="4.5"
-                    fill="#16A36B"
-                    stroke="#242B35"
-                    strokeWidth="2.3"
-                  />
-                  <path
-                    d="M65 37H78C79.1 37 80 37.9 80 39V41C80 42.1 79.1 43 78 43H65C63.3 43 62 41.7 62 40C62 38.3 63.3 37 65 37Z"
-                    fill="#FBBF24"
-                    stroke="#242B35"
-                    strokeWidth="2"
-                  />
-                  <circle cx="65.5" cy="40" r="1.3" fill="#242B35" />
-                </svg>
-              </span>
-            </span>
+            <div className="relative w-[132px] h-[56px] md:w-[148px] md:h-[62px] overflow-hidden shrink-0">
+              <img
+                src="/assets/aistudio/Gemini_Generated_Image_nl7navnl7navnl7n_a6d052eb.png"
+                alt="PointPay"
+                className="absolute max-w-none w-[148%] aspect-square left-1/2 -translate-x-1/2 -top-[102%] pointer-events-none select-none"
+              />
+            </div>
           </button>
 
           {/* Zone 2: Desktop Navigation Links */}
@@ -268,7 +174,7 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
         <div
           role="status"
           aria-live="polite"
-          className="fixed top-20 left-1/2 -translate-x-1/2 z-50 bg-primary text-on-primary px-5 py-3 rounded-full shadow-md flex items-center gap-2 text-xs font-semibold whitespace-nowrap"
+          className="fixed top-20 left-1/2 -translate-x-1/2 z-50 bg-gradient-to-r from-[#0b9c8a] via-[#0bb082] to-[#0cbd79] text-white px-5 py-3 rounded-full shadow-md flex items-center gap-2 text-xs font-semibold whitespace-nowrap"
         >
           <span className="material-symbols-outlined material-symbols-filled text-[18px]">
             check_circle
@@ -297,7 +203,7 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
                 onClick={() => handleTabChange(item.key)}
                 className={`min-h-[44px] flex flex-col items-center justify-center px-4 py-1 rounded-full transition-colors cursor-pointer whitespace-nowrap ${
                   isActive
-                    ? 'bg-primary-fixed/50 text-primary'
+                    ? 'bg-[#0bb082]/15 text-[#067362]'
                     : 'text-on-surface-variant hover:bg-surface-container'
                 }`}
               >

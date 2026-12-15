@@ -227,8 +227,8 @@ export const REWARDS_CATALOG: RewardItem[] = [
   },
   {
     id: 'reward-mystery-gift',
-    title: 'Monthly Mystery Gift (ZUS / Tealive)',
-    pointsCost: 200,
+    title: 'Weekly Mystery Rewards',
+    pointsCost: 300,
     image: IMAGES.rewardMysteryGift,
     accentColor: 'tertiary',
     monthlyLimit: 1,

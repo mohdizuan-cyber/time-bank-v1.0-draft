@@ -22,13 +22,13 @@ export const TebusView: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* Top Balance Bar */}
-      <section className="bg-primary-container rounded-2xl p-6 text-on-primary-fixed relative overflow-hidden">
+      <section className="bg-gradient-to-r from-[#0b9c8a] via-[#0bb082] to-[#0cbd79] rounded-2xl p-6 text-white relative overflow-hidden shadow-sm">
         <div className="flex items-center justify-between gap-4">
           <div className="space-y-1">
-            <p className="text-[11px] font-semibold uppercase tracking-wider text-on-primary-container">
+            <p className="text-[11px] font-semibold uppercase tracking-wider text-white/90">
               Katalog Ganjaran
             </p>
-            <h1 className="text-[26px] md:text-[32px] leading-tight font-bold text-on-primary-fixed tabular-nums">
+            <h1 className="text-[26px] md:text-[32px] leading-tight font-bold text-white tabular-nums drop-shadow-[0_1px_1px_rgba(0,0,0,0.12)]">
               Baki Anda: {activeChild.balance} Mata
             </h1>
           </div>
@@ -77,7 +77,7 @@ export const TebusView: React.FC = () => {
                 <div className="min-w-0 space-y-1">
                   {reward.monthlyLimit !== undefined && (
                     <p className="text-[11px] font-semibold text-on-tertiary-fixed-variant">
-                      Had Bulan Ini: {usedCount}/{reward.monthlyLimit}
+                      Had Minggu Ini: {usedCount}/{reward.monthlyLimit}
                     </p>
                   )}
                   <h3 className="text-base font-bold text-on-surface leading-snug">
@@ -100,12 +100,12 @@ export const TebusView: React.FC = () => {
                 onClick={() => redeemReward(reward.id)}
                 className={`w-full min-h-[44px] font-semibold text-sm px-5 py-2.5 rounded-xl transition-all whitespace-nowrap ${
                   canAfford
-                    ? 'bg-primary-container text-on-primary-fixed hover:brightness-95 active:scale-[0.98] cursor-pointer'
+                    ? 'bg-gradient-to-r from-[#0b9c8a] via-[#0bb082] to-[#0cbd79] text-white hover:brightness-95 active:scale-[0.98] cursor-pointer'
                     : 'bg-surface-container-high text-on-surface-variant cursor-not-allowed opacity-80'
                 }`}
               >
                 {isLimitReached
-                  ? 'Had Bulan Ini Dicapai'
+                  ? 'Had Minggu Ini Dicapai'
                   : canAfford
                   ? 'Tebus Sekarang'
                   : `Perlu ${missingPoints} Mata Lagi`}

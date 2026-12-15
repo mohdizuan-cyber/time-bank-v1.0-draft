@@ -47,7 +47,7 @@ export const AdminView: React.FC = () => {
                 src={activeChild.avatar}
                 alt={activeChild.name}
                 referrerPolicy="no-referrer"
-                className="w-9 h-9 rounded-full object-cover border border-primary-container shrink-0"
+                className="w-9 h-9 rounded-full object-cover border border-[#0bb082] shrink-0"
               />
               <span className="text-sm font-bold truncate">
                 {activeChild.label}
@@ -72,7 +72,7 @@ export const AdminView: React.FC = () => {
                     }}
                     className={`w-full min-h-[48px] text-left px-4 py-2.5 text-xs font-bold flex items-center justify-between transition-colors cursor-pointer ${
                       selected
-                        ? 'text-primary bg-primary-container/15'
+                        ? 'text-primary bg-[#0bb082]/12'
                         : 'text-on-surface hover:bg-surface-container-low'
                     }`}
                   >
@@ -182,7 +182,7 @@ export const AdminView: React.FC = () => {
                         <button
                           type="button"
                           onClick={() => approveReview(review.id)}
-                          className="min-h-[48px] bg-primary-container text-on-primary-fixed rounded-xl py-3 px-4 text-sm font-bold flex items-center justify-center gap-2 hover:brightness-95 active:scale-[0.98] transition-all cursor-pointer whitespace-nowrap"
+                          className="min-h-[48px] bg-gradient-to-r from-[#0b9c8a] via-[#0bb082] to-[#0cbd79] text-white rounded-xl py-3 px-4 text-sm font-bold flex items-center justify-center gap-2 hover:brightness-95 active:scale-[0.98] transition-all cursor-pointer whitespace-nowrap"
                         >
                           <span className="material-symbols-outlined">check_circle</span>
                           <span className="tabular-nums">Lulus (+{review.points})</span>
@@ -200,7 +200,7 @@ export const AdminView: React.FC = () => {
                       <div
                         className={`rounded-xl p-4 border flex items-center justify-between gap-3 ${
                           isApproved
-                            ? 'border-primary-container bg-primary-container/20 text-on-primary-fixed'
+                            ? 'border-[#0bb082]/40 bg-[#0bb082]/12 text-[#054d42]'
                             : 'border-secondary-container bg-secondary-container/25 text-on-secondary-fixed'
                         }`}
                       >
@@ -248,7 +248,7 @@ export const AdminView: React.FC = () => {
                   src={activeChild.avatar}
                   alt={activeChild.name}
                   referrerPolicy="no-referrer"
-                  className="w-16 h-16 rounded-full object-cover border-[2.5px] border-primary-container shadow-sm shrink-0"
+                  className="w-16 h-16 rounded-full object-cover border-[2.5px] border-[#0bb082] shadow-sm shrink-0"
                 />
                 <div>
                   <h2 className="text-base font-bold text-on-surface">

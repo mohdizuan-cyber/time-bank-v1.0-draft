@@ -17,7 +17,7 @@ const CATEGORY_STYLES: Record<
   { iconBg: string; iconText: string; amountText: string }
 > = {
   masuk: {
-    iconBg: 'bg-[#7ac943]/15',
+    iconBg: 'bg-[#0bb082]/15',
     iconText: 'text-primary',
     amountText: 'text-primary',
   },
@@ -70,11 +70,11 @@ export const RekodView: React.FC = () => {
               Penyata mata &amp; aktiviti harian {activeChild.name}
             </p>
           </div>
-          <div className="bg-primary-fixed/50 text-on-primary-container px-3.5 py-2 rounded-xl flex items-center gap-1.5 border border-primary-container/40 shrink-0">
-            <span className="material-symbols-outlined material-symbols-filled text-primary text-[18px]">
+          <div className="bg-gradient-to-r from-[#0b9c8a] via-[#0bb082] to-[#0cbd79] text-white px-3.5 py-2 rounded-xl flex items-center gap-1.5 shadow-sm shrink-0">
+            <span className="material-symbols-outlined material-symbols-filled text-white text-[18px]">
               account_balance_wallet
             </span>
-            <span className="text-xs md:text-sm font-bold text-primary tabular-nums whitespace-nowrap">
+            <span className="text-xs md:text-sm font-bold text-white tabular-nums whitespace-nowrap">
               {activeChild.balance} Mata
             </span>
           </div>
@@ -82,17 +82,17 @@ export const RekodView: React.FC = () => {
 
         {/* Mini Bento Stats */}
         <div className="grid grid-cols-2 gap-3.5">
-          <div className="bg-primary-container text-on-primary-fixed rounded-xl p-4 flex items-center justify-between gap-3">
+          <div className="bg-gradient-to-r from-[#0b9c8a] via-[#0bb082] to-[#0cbd79] text-white rounded-xl p-4 flex items-center justify-between gap-3 shadow-sm">
             <div>
-              <p className="text-[11px] font-semibold text-on-primary-fixed/80">
+              <p className="text-[11px] font-semibold text-white/90">
                 Mata Masuk
               </p>
-              <p className="text-xl md:text-2xl font-bold text-on-primary-fixed tabular-nums">
+              <p className="text-xl md:text-2xl font-bold text-white tabular-nums">
                 +{totalIn} Mata
               </p>
             </div>
-            <div className="w-10 h-10 rounded-full bg-on-primary-fixed/10 flex items-center justify-center shrink-0">
-              <span className="material-symbols-outlined material-symbols-filled text-on-primary-fixed">
+            <div className="w-10 h-10 rounded-full bg-white/15 flex items-center justify-center shrink-0">
+              <span className="material-symbols-outlined material-symbols-filled text-white">
                 trending_up
               </span>
             </div>

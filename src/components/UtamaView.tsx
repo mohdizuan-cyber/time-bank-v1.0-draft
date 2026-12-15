@@ -111,7 +111,7 @@ export const UtamaView: React.FC = () => {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         {/* Left Column: Balance & Daily Goal */}
         <section className="lg:col-span-5 space-y-4">
-          <div className="bg-primary-container rounded-2xl p-6 text-on-primary-fixed space-y-5">
+          <div className="bg-gradient-to-r from-[#0b9c8a] via-[#0bb082] to-[#0cbd79] rounded-2xl p-6 text-white space-y-5 shadow-sm">
             <div className="flex items-center justify-between gap-4">
               <div className="flex items-center gap-4 min-w-0">
                 <div className="w-14 h-14 rounded-full overflow-hidden border-[2.5px] border-white shadow-sm shrink-0 bg-surface-container-lowest">
@@ -123,10 +123,10 @@ export const UtamaView: React.FC = () => {
                   />
                 </div>
                 <div className="space-y-0.5 min-w-0">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-on-primary-container truncate">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-white/90 truncate">
                     Baki PointPay {activeChild.name}
                   </p>
-                  <p className="text-3xl sm:text-4xl font-extrabold tracking-tight tabular-nums">
+                  <p className="text-3xl sm:text-4xl font-extrabold tracking-tight tabular-nums text-white drop-shadow-[0_1px_1px_rgba(0,0,0,0.12)]">
                     {activeChild.balance} Mata
                   </p>
                 </div>
@@ -229,7 +229,7 @@ export const UtamaView: React.FC = () => {
                     <div
                       className={`w-12 h-12 rounded-xl flex items-center justify-center shrink-0 ${
                         isApproved
-                          ? 'bg-primary-fixed text-primary'
+                          ? 'bg-[#0bb082]/15 text-[#067362]'
                           : isPending
                           ? 'bg-tertiary-fixed text-tertiary'
                           : 'bg-surface-container text-on-surface-variant'
@@ -268,7 +268,7 @@ export const UtamaView: React.FC = () => {
                         ? 'bg-surface-container text-on-surface-variant cursor-default'
                         : isPending
                         ? 'bg-tertiary-fixed text-on-tertiary-fixed-variant hover:brightness-95 cursor-pointer'
-                        : 'bg-primary-container text-on-primary-fixed hover:brightness-95 active:scale-[0.98] cursor-pointer'
+                        : 'bg-gradient-to-r from-[#0b9c8a] via-[#0bb082] to-[#0cbd79] text-white hover:brightness-95 active:scale-[0.98] cursor-pointer'
                     }`}
                   >
                     <span className="material-symbols-outlined text-[18px]">
