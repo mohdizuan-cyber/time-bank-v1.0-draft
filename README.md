@@ -7,6 +7,7 @@
 Anda boleh terus mencuba aplikasi ini melalui pautan di bawah:
 
 **[Buka Aplikasi PointPay](https://ais-pre-ji3ohqilbrkviu3wpyqzg6-997319690506.asia-northeast1.run.app)**
+**[Buka Aplikasi PointPay v2](https://pointpay-demo.web.app/)**
 
 ---
 
